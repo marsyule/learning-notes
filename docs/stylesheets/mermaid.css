@@ -1,0 +1,12 @@
+/* Only pre-rendered chapter diagrams; never enlarge a narrow SVG to fill the column. */
+.md-typeset img[src*="/chapter"][src$=".svg"],
+.md-typeset img[src^="chapter"][src$=".svg"],
+.md-typeset img[src^="./chapter"][src$=".svg"] {
+  display: block;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: min(65vh, 560px);
+  object-fit: contain;
+  margin: 1.25rem auto;
+}

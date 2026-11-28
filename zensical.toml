@@ -5,6 +5,8 @@ site_url = "https://marsyule.github.io/learning-notes/"
 repo_url = "https://github.com/marsyule/learning-notes"
 repo_name = "marsyule/learning-notes"
 
+extra_css = ["stylesheets/mermaid.css"]
+
 [project.theme]
 language = "zh"
 features = [
