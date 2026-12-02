@@ -12,6 +12,8 @@ My learning notes on AI Agents, Linux, AI Coding, Python, and software engineeri
 | DeepAgents · Task03 | 第三章：虚拟文件系统与存储后端 | [阅读笔记](deepagents/chapter03.md) |
 | DeepAgents · Task04 | 第四章：任务规划与分解 | [阅读笔记](deepagents/chapter04.md) |
 | DeepAgents · Task05 | 第五章：子 Agent 与上下文隔离 | [阅读笔记](deepagents/chapter05.md) |
+| DeepAgents · Task06 | 第六章：异步子 Agent | [阅读笔记](deepagents/chapter06.md) |
+| DeepAgents · Task07 | 第七章：Skills 与渐进式披露 | [阅读笔记](deepagents/chapter07.md) |
 
 ## ✍️ 写作约定
 

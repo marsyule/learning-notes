@@ -13,6 +13,8 @@
 - [Task03｜第三章：虚拟文件系统与存储后端](deepagents/chapter03.md)
 - [Task04｜第四章：任务规划与分解](deepagents/chapter04.md)
 - [Task05｜第五章：子 Agent 与上下文隔离](deepagents/chapter05.md)
+- [Task06｜第六章：异步子 Agent](deepagents/chapter06.md)
+- [Task07｜第七章：Skills 与渐进式披露](deepagents/chapter07.md)
 
 ## 🧭 阅读说明
 
