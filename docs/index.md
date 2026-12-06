@@ -18,6 +18,12 @@
 - [Task07 / Ch08｜第八章：长期记忆](deepagents/chapter08.md)
 - [Task07 / Ch09｜第九章：Human-in-the-Loop](deepagents/chapter09.md)
 
+### [Agent Architecture](agent-architecture/index.md)
+
+独立记录 Agent 框架的核心抽象、源码架构与设计取舍。
+
+- [LangGraph｜从 StateGraph 到 Pregel Runtime](agent-architecture/langgraph.md)
+
 ## 🧭 阅读说明
 
 - **课程笔记**：记录关键概念、架构设计与可复现的代码实践。

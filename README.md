@@ -16,6 +16,8 @@ My learning notes on AI Agents, Linux, AI Coding, Python, and software engineeri
 | DeepAgents · Task07 | 第七章：Skills 与渐进式披露 | [阅读笔记](deepagents/chapter07.md) |
 | DeepAgents · Task07 / Ch08 | 第八章：长期记忆 | [阅读笔记](deepagents/chapter08.md) |
 | DeepAgents · Task07 / Ch09 | 第九章：Human-in-the-Loop | [阅读笔记](deepagents/chapter09.md) |
+| Agent Architecture | LangGraph、LangChain 与 Deep Agents 架构学习 | [专题笔记](agent-architecture/README.md) |
+| Agent Architecture · LangGraph | 从 StateGraph 到 Pregel Runtime | [阅读笔记](agent-architecture/langgraph.md) |
 
 ## ✍️ 写作约定
 

@@ -37,6 +37,10 @@ jobs:
           mkdir -p docs/deepagents
           cp deepagents/README.md docs/deepagents/index.md
           cp deepagents/chapter*.md docs/deepagents/
+          mkdir -p docs/agent-architecture
+          cp agent-architecture/README.md docs/agent-architecture/index.md
+          cp agent-architecture/*.md docs/agent-architecture/
+          rm docs/agent-architecture/README.md
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:

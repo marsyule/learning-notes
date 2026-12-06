@@ -37,12 +37,14 @@ def normalize_svg_size(path, root):
 with TemporaryDirectory() as tmp:
     config = Path(tmp) / "puppeteer.json"
     config.write_text('{"args":["--no-sandbox","--disable-setuid-sandbox"]}', encoding="utf-8")
-    for source in sorted(Path("deepagents").glob("chapter*.md")):
+    sources = [*Path("deepagents").glob("chapter*.md"),
+               *Path("agent-architecture").glob("*.md")]
+    for source in sorted(sources):
         text = source.read_text(encoding="utf-8")
         count = len(FENCE.findall(text))
         if not count:
             continue
-        target = Path("docs/deepagents") / source.name
+        target = Path("docs") / source.parent / ("index.md" if source.name == "README.md" else source.name)
         subprocess.run([
             "mmdc", "-i", str(source), "-o", str(target),
             "-p", str(config), "-t", "neutral", "-b", "white",
