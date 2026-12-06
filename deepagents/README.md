@@ -13,6 +13,8 @@
 | Task05 | 第五章：子 Agent 与上下文隔离 | [阅读笔记](chapter05.md) |
 | Task06 | 第六章：异步子 Agent | [阅读笔记](chapter06.md) |
 | Task07 | 第七章：Skills 与渐进式披露 | [阅读笔记](chapter07.md) |
+| Task07 / Ch08 | 第八章：长期记忆 | [阅读笔记](chapter08.md) |
+| Task07 / Ch09 | 第九章：Human-in-the-Loop | [阅读笔记](chapter09.md) |
 
 ## 学习方式
 

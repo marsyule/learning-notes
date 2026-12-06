@@ -14,6 +14,8 @@ My learning notes on AI Agents, Linux, AI Coding, Python, and software engineeri
 | DeepAgents · Task05 | 第五章：子 Agent 与上下文隔离 | [阅读笔记](deepagents/chapter05.md) |
 | DeepAgents · Task06 | 第六章：异步子 Agent | [阅读笔记](deepagents/chapter06.md) |
 | DeepAgents · Task07 | 第七章：Skills 与渐进式披露 | [阅读笔记](deepagents/chapter07.md) |
+| DeepAgents · Task07 / Ch08 | 第八章：长期记忆 | [阅读笔记](deepagents/chapter08.md) |
+| DeepAgents · Task07 / Ch09 | 第九章：Human-in-the-Loop | [阅读笔记](deepagents/chapter09.md) |
 
 ## ✍️ 写作约定
 

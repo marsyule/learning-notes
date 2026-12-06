@@ -15,6 +15,8 @@
 - [Task05｜第五章：子 Agent 与上下文隔离](deepagents/chapter05.md)
 - [Task06｜第六章：异步子 Agent](deepagents/chapter06.md)
 - [Task07｜第七章：Skills 与渐进式披露](deepagents/chapter07.md)
+- [Task07 / Ch08｜第八章：长期记忆](deepagents/chapter08.md)
+- [Task07 / Ch09｜第九章：Human-in-the-Loop](deepagents/chapter09.md)
 
 ## 🧭 阅读说明
 
