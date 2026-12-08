@@ -36,7 +36,8 @@ jobs:
         run: |
           mkdir -p docs/deepagents
           cp deepagents/README.md docs/deepagents/index.md
-          cp deepagents/chapter*.md docs/deepagents/
+          cp deepagents/*.md docs/deepagents/
+          rm docs/deepagents/README.md
           mkdir -p docs/agent-architecture
           cp agent-architecture/README.md docs/agent-architecture/index.md
           cp agent-architecture/*.md docs/agent-architecture/
