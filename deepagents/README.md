@@ -15,6 +15,7 @@
 | Task07 | 第七章：Skills 与渐进式披露 | [阅读笔记](chapter07.md) |
 | Task07 / Ch08 | 第八章：长期记忆 | [阅读笔记](chapter08.md) |
 | Task07 / Ch09 | 第九章：Human-in-the-Loop | [阅读笔记](chapter09.md) |
+| Task08 | 结营冲刺：综合项目开发与 Demo 复盘 | [阅读笔记](task08.md) |
 
 ## 学习方式
 
