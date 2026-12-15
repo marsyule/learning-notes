@@ -38,7 +38,8 @@ with TemporaryDirectory() as tmp:
     config = Path(tmp) / "puppeteer.json"
     config.write_text('{"args":["--no-sandbox","--disable-setuid-sandbox"]}', encoding="utf-8")
     sources = [*Path("deepagents").glob("chapter*.md"),
-               *Path("agent-architecture").glob("*.md")]
+               *Path("agent-architecture").glob("*.md"),
+               *Path("how-agentic").glob("*.md")]
     for source in sorted(sources):
         text = source.read_text(encoding="utf-8")
         count = len(FENCE.findall(text))

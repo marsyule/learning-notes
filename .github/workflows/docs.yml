@@ -42,6 +42,10 @@ jobs:
           cp agent-architecture/README.md docs/agent-architecture/index.md
           cp agent-architecture/*.md docs/agent-architecture/
           rm docs/agent-architecture/README.md
+          mkdir -p docs/how-agentic
+          cp how-agentic/README.md docs/how-agentic/index.md
+          cp how-agentic/*.md docs/how-agentic/
+          rm docs/how-agentic/README.md
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:

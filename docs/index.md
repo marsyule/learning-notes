@@ -24,6 +24,12 @@
 
 - [LangGraph｜从 StateGraph 到 Pregel Runtime](agent-architecture/langgraph.md)
 
+### [How-Agentic](how-agentic/index.md)
+
+记录 Datawhale《从零开始设计智能体》（How-Agentic）的学习过程、原理梳理、思考题整理与代码实践。
+
+- [Ch01｜第一章：认识智能体——从 Agent Loop 到 Harness](how-agentic/chapter01.md)
+
 ## 🧭 阅读说明
 
 - **课程笔记**：记录关键概念、架构设计与可复现的代码实践。
@@ -34,5 +40,7 @@
 
 - [GitHub 公开仓库](https://github.com/marsyule/learning-notes)
 - [DeepAgents In Action 官方教程](https://datawhalechina.github.io/deepagents-in-action/)
+- [How-Agentic 官方教程](https://datawhalechina.github.io/how-agentic/zh/#code)
+- [How-Agentic 组队学习 #20](https://teamlearning.datawhale.cn/activities/20)
 
 > 本站为个人学习记录，不代表课程官方观点。

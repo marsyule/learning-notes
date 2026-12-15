@@ -18,6 +18,8 @@ My learning notes on AI Agents, Linux, AI Coding, Python, and software engineeri
 | DeepAgents · Task07 / Ch09 | 第九章：Human-in-the-Loop | [阅读笔记](deepagents/chapter09.md) |
 | Agent Architecture | LangGraph、LangChain 与 Deep Agents 架构学习 | [专题笔记](agent-architecture/README.md) |
 | Agent Architecture · LangGraph | 从 StateGraph 到 Pregel Runtime | [阅读笔记](agent-architecture/langgraph.md) |
+| How-Agentic | 《从零开始设计智能体》课程学习记录 | [课程笔记](how-agentic/README.md) |
+| How-Agentic · Ch01 | 第一章：认识智能体——从 Agent Loop 到 Harness | [阅读笔记](how-agentic/chapter01.md) |
 
 ## ✍️ 写作约定
 
@@ -30,5 +32,8 @@ My learning notes on AI Agents, Linux, AI Coding, Python, and software engineeri
 
 - [DeepAgents In Action 官方仓库](https://github.com/datawhalechina/deepagents-in-action)
 - [DeepAgents In Action 在线阅读](https://datawhalechina.github.io/deepagents-in-action/)
+- [How-Agentic 官方仓库](https://github.com/datawhalechina/how-agentic)
+- [How-Agentic 在线阅读](https://datawhalechina.github.io/how-agentic/zh/#code)
+- [How-Agentic 组队学习活动 #20](https://teamlearning.datawhale.cn/activities/20)
 
 > This repository contains personal learning notes, not official course materials.
