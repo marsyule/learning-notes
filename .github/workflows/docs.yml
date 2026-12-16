@@ -45,6 +45,7 @@ jobs:
           mkdir -p docs/how-agentic
           cp how-agentic/README.md docs/how-agentic/index.md
           cp how-agentic/*.md docs/how-agentic/
+          if [ -d how-agentic/assets ]; then cp -r how-agentic/assets docs/how-agentic/; fi
           rm docs/how-agentic/README.md
       - name: Set up Node.js
         uses: actions/setup-node@v4

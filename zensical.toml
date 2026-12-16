@@ -11,7 +11,6 @@ extra_css = ["stylesheets/mermaid.css"]
 language = "zh"
 features = [
   "navigation.instant",
-  "navigation.sections",
   "navigation.top",
   "toc.follow",
   "search.highlight",
